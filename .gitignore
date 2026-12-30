@@ -22,3 +22,8 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+/2026-11-09 15-17-42.mp4
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/vaccination_db
+/database/database.sqlite
